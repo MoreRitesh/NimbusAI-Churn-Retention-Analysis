@@ -1,0 +1,11 @@
+category,customers_with_tickets,churned_customers,churn_rate
+billing,437,109,0.25
+technical,472,115,0.24
+security,505,113,0.22
+performance,472,106,0.22
+feature_request,446,97,0.22
+account,475,100,0.21
+data_export,472,99,0.21
+onboarding,464,95,0.2
+integration,475,96,0.2
+api,492,98,0.2
